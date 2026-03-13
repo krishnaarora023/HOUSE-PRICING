@@ -5,7 +5,7 @@
 ![Seaborn](https://img.shields.io/badge/Visualization-Seaborn-orange)
 ![Scikit-Learn](https://img.shields.io/badge/Machine%20Learning-Linear%20Regression-red)
 
-A **Data Analysis and Machine Learning project** that explores housing data, performs **data cleaning, visualization, and predictive modeling** to understand the factors that influence house prices.
+A **Data Science and Machine Learning project** that explores housing data, performs **data cleaning, visualization, and predictive modeling** to understand the factors that influence house prices.
 
 This project was developed using **Python in Google Colab**.
 
